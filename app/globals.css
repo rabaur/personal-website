@@ -130,6 +130,15 @@ a:hover {
   }
 }
 
+/* Wide screens: the label column moves out into the left margin so the
+   content column spans the full board width, flush with the header above.
+   Needs board-max + 2 × (label-col + gap-cell) = 760 + 2 × 164 = 1088px. */
+@media (min-width: 1088px) {
+  .row {
+    margin-left: calc(-1 * (var(--label-col) + var(--gap-cell)));
+  }
+}
+
 /* ---- Type helpers ---- */
 
 .display {

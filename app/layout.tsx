@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Barlow_Condensed, Crimson_Pro } from "next/font/google";
+import { GeistSans } from "geist/font/sans";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import "./globals.css";
@@ -36,7 +37,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${barlowCondensed.variable} ${crimsonPro.variable}`}
+      className={`${barlowCondensed.variable} ${crimsonPro.variable} ${GeistSans.variable}`}
     >
       <body>
         <main className="board">
