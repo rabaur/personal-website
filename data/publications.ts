@@ -7,6 +7,12 @@ export interface Publication {
 
 export const publications: Publication[] = [
   {
+    title: "Learning from Everything: Dense Rewards from Every Kind of Feedback",
+    authors: ["Emmy Zhou", "Raphaël Baur", "Thomas Kleine Buening", "Mennatallah El-Assady", "Giorgia Ramponi", "Andreas Krause"],
+    conference: "ICLR2027",
+    url: "https://openreview.net/forum?id=CxWnjRy2cg",
+  },
+  {
     title: "MAVRL: Learning Reward Functions from Multiple Feedback Types with Amortized Variational Inference",
     authors: ["Raphaël Baur", "Yannick Metz", "Maria Gkoulta", "Mennatallah El-Assady", "Giorgia Ramponi", "Thomas Kleine Buening"],
     conference: "ICML2026",

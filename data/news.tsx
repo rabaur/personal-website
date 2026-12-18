@@ -7,6 +7,18 @@ export interface NewsItem {
 
 export const news: NewsItem[] = [
   {
+    date: "2026-12-18",
+    content: (
+      <>
+        Our paper &ldquo;
+        <a href="https://openreview.net/forum?id=CxWnjRy2cg">
+          Learning from Everything: Dense Rewards from Every Kind of Feedback
+        </a>
+        &rdquo; was accepted at ICLR 2027!
+      </>
+    ),
+  },
+  {
     date: "2026-10-06",
     content: (
       <>
